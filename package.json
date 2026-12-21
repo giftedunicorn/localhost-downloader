@@ -13,7 +13,7 @@
     "downloader"
   ],
   "author": "Feng Liu",
-  "license": "ISC",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "cors": "^2.8.5",
     "express": "^4.21.2"

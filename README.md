@@ -88,7 +88,7 @@ The server runs on port 3001 by default. You can modify this in the `index.js` f
 
 ## 📝 License
 
-This project is licensed under the ISC License - see the LICENSE file for details.
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
 
 ## 👤 Author
 
